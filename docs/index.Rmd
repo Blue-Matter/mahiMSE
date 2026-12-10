@@ -312,7 +312,7 @@ RCM (Huynh 2026)
 
 Slick (Hordyk et al. 2026, v1.0.2)
 
-* [Slick MSE results object](tsd/data/Slick/mahiSlick.rda)
+* [Slick MSE results object](tsd/data/Slick/mahiSlick_3.rda)
 * [Slick Project Page](https://slick.bluematterscience.com/)
 * [Slick Online App](https://shiny.bluematterscience.com/app/slick)
 * Presentation of MSE results
