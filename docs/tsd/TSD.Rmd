@@ -1207,7 +1207,7 @@ MSE results are presented using the [Slick App (Hordyk et al. 2026)](https://sli
 
 Slick provides a relatively accessible tool for comparing CMP performance across OMs and metrics. 
 
-Demonstration results are available in a Slick object for download from [here](data/Slick/mahiSlick_3.slick).
+Demonstration results are available in a Slick object for download from [here](data/Slick/mahiSlick_3.rds).
 
 The easiest approach is to navigate to [Slick online](https://harveststrategies.org/management-strategy-evaluation/shiny-app/) and upload this object. 
 

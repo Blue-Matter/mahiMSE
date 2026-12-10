@@ -244,7 +244,7 @@ The presentations of the review meeting roughly follow the steps of the Trial Sp
 
 ## Demonstration MSE results
 
-1. Download the [Slick object](tsd/data/Slick/mahiSlick_3.slick) with demonstration MSE results
+1. Download the [Slick object](tsd/data/Slick/mahiSlick_3.rds) with demonstration MSE results
 2. Go to the [Slick App Online](https://shiny.bluematterscience.com/app/slick)
 3. Load up the slick object from your computer and explore results. 
 
